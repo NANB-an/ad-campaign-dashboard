@@ -65,6 +65,7 @@ The layout adapts seamlessly to different screen sizes using Tailwind’s respon
 - Mobile: Single-column layout for readability  
 
 ---
-
+Live Demo:
+ https://ad-campaign-dashboard-l7ji.vercel.app/
 
 
